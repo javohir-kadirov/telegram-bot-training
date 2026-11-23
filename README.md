@@ -210,6 +210,35 @@ Response error 404
 
 The project demonstrates how a Telegram bot can communicate with an external service while keeping API communication separate from message-handling logic.
 
+### Day 8 — Finite State Machine (FSM) and User Registration
+
+- Learned FSM concepts in aiogram 3.x.
+- Created states using `State` and `StatesGroup`.
+- Implemented multi-step registration using `FSMContext`.
+- Used `set_state()` to control transitions between states.
+- Stored user input using `update_data()`.
+- Retrieved registration data using `get_data()`.
+- Implemented `/register` and `/cancel` commands.
+- Cleared FSM data using `state.clear()`.
+- Added name and phone number validation.
+- Handled invalid user input without interrupting registration.
+- Tested registration, cancellation, and validation scenarios.
+
+**Project: FSM Registration Bot**
+
+A Telegram bot that collects a user's name, phone number, and requested service through a multi-step conversation.
+
+**Commands:**
+- `/register` — Start a new registration.
+- `/cancel` — Cancel registration and clear stored data.
+
+**Technologies:** Python, aiogram 3.x, asyncio, FSM, MemoryStorage, logging.
+
+**Run:**
+```bash
+python -m day08.main
+```
+
 ## Technologies
 
 - Python 3
@@ -354,7 +383,7 @@ Press `Ctrl+C` to stop a running bot.
 
 ## Project Status
 
-**Day 7 of 30 — Practical Tasks Completed**
+**Day 8 of 30 — Practical Tasks Completed**
 
 Completed topics:
 
